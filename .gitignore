@@ -1,0 +1,7 @@
+# KiCad / PCB temporary & backup files
+*-backups/
+*.bak
+*.lck
+*.kicad_prl
+fp-info-cache
+~*
